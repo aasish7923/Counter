@@ -10,7 +10,14 @@
     margin: 0px 0px 10px 0px;
 }
 #actions{
-    width: 200px;
+    width: 250px;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-between;
+}
+#reset{
+    width: 250px;
+}
+.buttons{
+    width: 58px;
+    margin-bottom: 5px;
 }
